@@ -1,0 +1,6 @@
+{
+  "name": "DJ Mixer",
+  "description": "Consola DJ con dos platos virtuales en libGDX, crossfader central, ecualizador de 3 bandas y control de tempo y pitch en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
