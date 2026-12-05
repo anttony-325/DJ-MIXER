@@ -18,3 +18,5 @@ jobs:
       run: chmod +x gradlew
     - name: Build with Gradle
       run: ./gradlew assembleDebug
+    - name: upload APK
+      uses: actions/upload-artifafact@v4
