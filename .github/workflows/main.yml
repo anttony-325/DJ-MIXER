@@ -19,4 +19,4 @@ jobs:
     - name: Build with Gradle
       run: ./gradlew assembleDebug
     - name: upload APK
-      uses: actions/upload-artifafact@v4
+      uses: actions/upload-artifact@v4
