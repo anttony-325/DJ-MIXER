@@ -1,11 +1,11 @@
 name: Android CI
 on:
-push:
+  push:
     branches: [ "main" ]
 jobs:
   build:
     runs-on: ubuntu-latest
-steps:
+    steps:
     - name: Checkout
       uses: actions/checkout@v4
     - name: Set up JDK 17
